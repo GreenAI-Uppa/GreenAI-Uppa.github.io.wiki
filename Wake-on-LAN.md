@@ -2,7 +2,7 @@ Official documentation : https://help.ubuntu.com/community/WakeOnLan
 
 To test if the machine is compatible with Wake on LAN, first execute the following command :
 
-`sudo ethtool <NIC>`
+`sudo ethtool <NIC>` the **Network Interface Controller** can be found with `ifconfig`
 
 And you need to find the letter **g** in _Supports Wake-on_ and _Wake-on_ lines.
 
